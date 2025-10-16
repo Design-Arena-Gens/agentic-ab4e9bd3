@@ -1,0 +1,50 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "type": "income",
+      "amount": 5000,
+      "date": "2025-10-01T10:00:00.000Z",
+      "category": "Salary",
+      "description": "Monthly salary"
+    },
+    {
+      "id": "2",
+      "type": "expense",
+      "amount": 1500,
+      "date": "2025-10-01T12:00:00.000Z",
+      "category": "Rent",
+      "description": "Apartment rent"
+    },
+    {
+      "id": "3",
+      "type": "expense",
+      "amount": 100,
+      "date": "2025-10-02T18:30:00.000Z",
+      "category": "Groceries",
+      "description": "Weekly groceries"
+    },
+    {
+      "id": "4",
+      "type": "expense",
+      "amount": 50,
+      "date": "2025-10-03T20:00:00.000Z",
+      "category": "Entertainment",
+      "description": "Movie tickets"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "1",
+      "category": "Groceries",
+      "amount": 400,
+      "month": "2025-10"
+    },
+    {
+      "id": "2",
+      "category": "Entertainment",
+      "amount": 200,
+      "month": "2025-10"
+    }
+  ]
+}
